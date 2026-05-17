@@ -1,0 +1,10 @@
+Ville,Modele,Horizon,RMSE,MAE,R2,MAPE,DirAcc
+Bruxelles,XGBoost,H+1h,2.561,2.044,0.7415,17.9,55.9
+Bruxelles,XGBoost,H+6h,2.56,2.036,0.7417,17.8,57.1
+Bruxelles,XGBoost,H+24h,2.551,2.036,0.7436,17.8,56.6
+Anvers,XGBoost,H+1h,2.528,2.018,0.7472,14.2,56.4
+Anvers,XGBoost,H+6h,2.54,2.032,0.7447,14.3,57.0
+Anvers,XGBoost,H+24h,2.529,2.021,0.7471,14.2,56.9
+Liege,XGBoost,H+1h,2.083,1.651,0.7789,12.9,52.9
+Liege,XGBoost,H+6h,2.24,1.785,0.7444,14.0,52.1
+Liege,XGBoost,H+24h,2.44,1.955,0.6971,15.4,50.4
